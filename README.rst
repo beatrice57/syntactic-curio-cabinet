@@ -9,7 +9,7 @@ Beatrice Santorini over the years of various syntactic phenomena:
 - (Possibly) unexpected main clause phenomena in subordinate contexts
 - (Possibly) unexpected violations of variously proposed constraints on
   wh-movement (Condition on Extraction Domains, Empty Category Principle,
-  classic subjancency)
+  classic subjacency)
 
 Citation
 ========
